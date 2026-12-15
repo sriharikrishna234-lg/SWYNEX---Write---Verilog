@@ -1,0 +1,4 @@
+Test_ID,Test_Case,Expected_Result,Observed_Result,Evidence,Status
+TC01,Normal operation,,
+TC02,Missing input,,
+TC03,Invalid input,,
